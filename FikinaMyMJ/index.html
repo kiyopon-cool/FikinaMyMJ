@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Love You</title>
+  <meta name="description" content="Semangat beraktifitas ya sayang">
+  <meta name="author" content="Jascha Islami Rustam">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
+
+</head>
+
+<body>
+  <div class="kontener2" id="kontener2">
+    <h1>Hai Sayang, Selamat Datang Di Website Khusus Buat Kamu</h1>
+    <button class="tombol" id="tombol">Klik disini yaa cantikk</button>
+
+  </div>
+
+  <div class="kontener" id="kontener">
+    <div class="dalemnya_kontener">
+      <h1 class="judul_halaman">I Love You</h1>
+      <a class="tombol_menu" onclick="klikMenu()"></a>
+      <section class="halaman1 dalemnya_halaman" onclick="PindahKeHalaman(0)">
+        <h1 class="judul_halaman">Aku</h1>
+        <br>
+        <img src="./gambar/fiki3.jpeg" alt="Web Bucin Html, Css, Js" class="gambar">
+        </video>
+        <br>
+        <div class="bagianucapan">
+          <p class="isidariucapan">ini foto pertama yang kamu kirim engga sekali liat, jujur aku kaget, ternyata ada yaa orang single secantik inii, aku kira hanya filter dan makeup ternyata natural nya cantik bangett!!.
+             Kamu sempurna dimataku, aku pengen kenal kamu lebihhhh jauhhh , jauh nya tuh jauh banget banget bangett, terlalu alay ya?? gapapa yaa hon , kamu ke slide selanjutnyaa ya honn
+          </p>
+        </div>
+      </section>
+      <section class="halaman2 dalemnya_halaman" onclick="PindahKeHalaman(1)">
+        <h1 class="judul_halaman">Sayang</h1>
+        <br>
+        <img src="./gambar/fiki2.jpeg" alt="Web Bucin Html, Css, Js" class="gambar">
+        <br>
+        <div class="bagianucapan">
+          <p class="isidariucapan">Sayang,
+            ngapa dah tu idung di tarik tarik, udah pesek mah pesek aja hon, lagian pesek juga ga burukk kokk honn, gaperlu insecure yaa, ohh ya jangan sungkan cerita sama aku yaa, aku ini pendengar dan pemberi solusi terbaik buat kamu
+            , santai aja aku engga ilfeel kok mau seburuk apapun kamu honn, tapi kek nya gw kecintaan banget dehh, padahal cuman sekedar chat dan ini aku ketik dari hati ya hon, kamu kecintaan ga sama aku?? hahahha kepedean sih ini
+            ohh yaa hon aku lagi ngerjain ini kamu lagi ngapain yahh? hahah mulai ngaco nih ke slide selanjutnya yaaa honn
+          </p>
+        </div>
+      </section>
+      <section class="halaman3 dalemnya_halaman" onclick="PindahKeHalaman(2)">
+        <h1 class="judul_halaman">Kamu</h1>
+        <br>
+        <img src="./gambar/fiki1.jpeg" alt="Web Bucin Html, Css, Js" class="gambar">
+        <br>
+        <div class="bagianucapan">
+          <p class="isidariucapan">yahh udah di slide terakhir aja nih, btw ini foto kesukaann akuu tauu lucu bangett mukanyaa,gimana rasanya dicintai ugal ugalan?? hahahha, kayanya aku bakal gamon tau kalau kamu tinggalin, aku takut nanti ada cowo kampus deketin kamu teruss kamu bohong sama aku kalau kamu lagi deket sama dia.
+            Kalau aku, kayanya aku udah ga ada energi buat begitu karena aku sebelumnya gagal, aku harap kamu sama aku terus selamanya dan aku gamau dijadiin kenangan doangg, usahain minimal kita bisa ketemu dulu lah yakann hahahha, ohh ya hon aku sayang banget sama kamu hon, alwayss with youu my typee omaygatt hahahaha. Love You Sayanggg
+          </p>
+        </div>
+      </section>
+      <section class="halaman4 dalemnya_halaman" onclick="PindahKeHalaman(3)">
+        <h1 class="judul_halaman">Fiki Uswah Nabilah</h1>
+        <br>
+        <h1 id="waktu"></h1>
+        <script type="text/javascript">
+          document.write("<center>");
+          var hari = new Date();
+          var jam = hari.getHours();
+          if (jam >= 0 && jam < 12) {
+            document.write(
+              "<h1 class='ucapan'>Selamat Pagi Sayang!</h1><p class='isiucapan'>Saat aku membuka mata setiap harinya, yang ingin aku lihat hanya kamu. i love you sayang <3<p>"
+            );
+          } else if (jam == 12) {
+            document.write(
+              "<h1 class='ucapan'>Selamat Siang Sayang!</h1><p class='isiucapan'>Jangan Lupa Makan Yaa Sayang. i love you sayang <3<p>"
+            );
+          } else if (jam >= 12 && jam <= 17) {
+            document.write(
+              "<h1 class='ucapan'>Selamat Siang Menjelang Sore Sayang!</h1><p class='isiucapan'>Jangan Lupa Mandi + Jam demi jam telah kamu lalui dengan baik, persiapkan diri kamu untuk aktifitas yang akan datang ya sayang. i love you sayang <3<p>"
+            );
+          } else {
+            document.write(
+              "<h1 class='ucapan'>Selamat Malam Sayang!</h1><p class='isiucapan'>Setelah seharian beraktifitas, kini telah tiba saatnya untuk beristirahat, rebahkan dirimu di kasur kesayanganmu. kabari aku disetiap kegiatanmu. i love you sayang <3<p>"
+            );
+          }
+          document.write("</center>");
+        </script>
+
+        <div class="form-pesan">
+  <button onclick="pindahHalaman()">Kirim Pesan 💌</button>
+
+</div>
+      </section>
+    </div>
+    </div>
+      
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.min.js"
+    integrity="sha512-synHs+rLg2WDVE9U0oHVJURDCiqft60GcWOW7tXySy8oIr0Hjl3K9gv7Bq/gSj4NDVpc5vmsNkMGGJ6t2VpUMA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.rawgit.com/bungfrangki/efeksalju/2a7805c7/efek-salju.js" type="text/javascript"></script>
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>

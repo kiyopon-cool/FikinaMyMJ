@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+body,
+html {
+  -webkit-tap-highlight-color: transparent;
+  height: 100%;
+  background: linear-gradient(-45deg, #f1ca89, #f29191, #907fa4, #4aa96c);
+  background-size: 400% 400%;
+  animation: animasiBegron 15s ease infinite;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  overflow-y: hidden;
+}
+
+.kontener2 {
+  padding: 20px;
+  text-align: center;
+  margin-top: 17%;
+}
+
+.kontener2 h1 {
+  color: #f5f5f5;
+}
+
+.kontener2 .tombol {
+  padding: 10px 30px;
+  background: transparent;
+  color: #BCCFD7;
+  outline: none;
+  border: 2px solid #BCCFD7;
+  border-radius: 10px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+}
+
+.kontener2 .tombol:hover {
+  cursor: pointer;
+  background: #BCCFD7;
+  color: #f5f5f5;
+}
+
+.kontener {
+  padding: 20px;
+  height: 100%;
+}
+
+.dalemnya_kontener {
+  text-align: center;
+  background: #867ae9;
+  width: 100%;
+  height: 94%;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+}
+
+.dalemnya_halaman {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-transition: -webkit-transform 0.3s;
+  transition: transform 0.3s;
+}
+
+section .gambar {
+  width: 180px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+section .ucapan {
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  color: #404040;
+}
+
+section .isiucapan {
+  color: #707070;
+  width: 82%;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+.bagianucapan {
+  color: #5a3e45;
+  font-size: 12px;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  background: linear-gradient(145deg, #fff0f5, #ffe4ec);
+  border-radius: 20px;
+
+  /* efek 3D soft */
+  box-shadow: 
+    8px 8px 18px rgba(0,0,0,0.15),
+    -6px -6px 12px rgba(255,255,255,0.7);
+
+  font-family: 'Poppins', sans-serif;
+  transform: perspective(1000px) rotateX(2deg);
+  transition: all 0.4s ease;
+}
+
+/* efek saat disentuh */
+.bagianucapan:hover {
+  transform: perspective(1000px) rotateX(0deg) scale(1.02);
+  box-shadow: 
+    12px 12px 25px rgba(0,0,0,0.2),
+    -8px -8px 15px rgba(255,255,255,0.8);
+}
+
+/* isi teks */
+.isidariucapan {
+  line-height: 1.8;
+  text-align: justify;
+  color: #6b4c52;
+
+  /* efek teks lembut */
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+}
+
+section.halaman1 {
+  background: #ff96ad;
+  -webkit-transition-delay: 0s;
+  transition-delay: 0s;
+}
+
+section.halaman2 {
+  background: #BCCFD7;
+  -webkit-transition-delay: 0.05s;
+  transition-delay: 0.05s;
+}
+
+section.halaman3 {
+  background: #D3B0AD;
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+}
+
+section.halaman4 {
+  background: #f1ca89;
+  -webkit-transition-delay: 0.15s;
+  transition-delay: 0.15s;
+}
+
+section.after {
+  -webkit-transform: translateY(100%);
+  transform: translateY(100%);
+}
+
+.tombol_menu {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  height: 70px;
+  width: 54px;
+  cursor: pointer;
+  background: url(./gambar/menu.png) no-repeat center;
+  background-size: 44px;
+}
+
+.tombol_menu:active {
+  opacity: 0.2;
+}
+
+.judul_halaman {
+  color: white;
+  font-weight: 500;
+  font-size: 1.5rem;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  margin: 0;
+  line-height: 70px;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* PAGE STATE */
+.page-halaman1 section.halaman1 { -webkit-transition-delay: 0s; transition-delay: 0s; }
+.page-halaman1 section.halaman2 { -webkit-transition-delay: 0.15s; transition-delay: 0.15s; }
+.page-halaman1 section.halaman3 { -webkit-transition-delay: 0.1s; transition-delay: 0.1s; }
+.page-halaman1 section.halaman4 { -webkit-transition-delay: 0.05s; transition-delay: 0.05s; }
+
+.page-halaman2 section.halaman1 { -webkit-transition-delay: 0s; transition-delay: 0s; }
+.page-halaman2 section.halaman2 { -webkit-transition-delay: 0.05s; transition-delay: 0.05s; }
+.page-halaman2 section.halaman3 { -webkit-transition-delay: 0.1s; transition-delay: 0.1s; }
+.page-halaman2 section.halaman4 { -webkit-transition-delay: 0.05s; transition-delay: 0.05s; }
+
+.buka_menu section {
+  cursor: pointer;
+}
+
+.buka_menu section.halaman1 {
+  -webkit-transform: translateY(70px);
+  transform: translateY(70px);
+  -webkit-transition-delay: 0.15s;
+  transition-delay: 0.15s;
+}
+
+.buka_menu section.halaman2 {
+  -webkit-transform: translateY(140px);
+  transform: translateY(140px);
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+}
+
+.buka_menu section.halaman3 {
+  -webkit-transform: translateY(210px);
+  transform: translateY(210px);
+  -webkit-transition-delay: 0.05s;
+  transition-delay: 0.05s;
+}
+
+.buka_menu section.halaman4 {
+  -webkit-transform: translateY(280px);
+  transform: translateY(280px);
+  -webkit-transition-delay: 0s;
+  transition-delay: 0s;
+}
+
+/* Animasi Background */
+@keyframes animasiBegron {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* tambahan responsive & animasi text */
+.kontener { display: none; }
+
+@media (min-width: 300px) and (max-width: 640px) {
+  .ml1 { margin-top: 45%; }
+  .kontener2 { margin-top: 60%; }
+}
+
+.ml1 {
+  margin-top: 10%;
+  color: #404040;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  font-size: 1.2em;
+}
+
+.ml1 .letter { display: inline-block; }
+
+.ml1 .text-wrapper { position: relative; display: inline-block; }
+
+.ml1 .line {
+  opacity: 0;
+  position: absolute;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background-color: #404040;
+  transform-origin: 0 0;
+}
+
+.ml2 {
+  color: #404040;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  font-size: 1em;
+}
+
+.ml2 .letter { display: inline-block; }
+/* Form pesan */
+.form-pesan {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.form-pesan input,
+.form-pesan textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-pesan textarea {
+  height: 100px;
+  resize: none;
+}
+
+.form-pesan input:focus,
+.form-pesan textarea:focus {
+  border-color: #ff6b81;
+  box-shadow: 0 0 5px rgba(255, 107, 129, 0.5);
+}
+
+.form-pesan button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff6b81;
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-pesan button:hover {
+  background: #ff4757;
+  transform: scale(1.05);
+}
